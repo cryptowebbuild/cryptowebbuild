@@ -12,6 +12,9 @@
 
   <!-- Quick Action & Social Badges -->
   <p align="center">
+    <a href="https://tools.cryptowebbuild.com" target="_blank">
+      <img src="https://img.shields.io/badge/Web%20Tools-tools.cryptowebbuild.com-8A2BE2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="CryptoWebBuild Tools" />
+    </a>
     <a href="https://cryptowebbuild.com" target="_blank">
       <img src="https://img.shields.io/badge/Agency%20Website-cryptowebbuild.com-00F0FF?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Website" />
     </a>
@@ -74,6 +77,56 @@ I lead **CryptoWebBuild**, a high-performance digital agency delivering end-to-e
 </table>
 
 ---
+
+### 🛠️ Featured Suite: [CryptoWebBuild Tools](https://tools.cryptowebbuild.com/) — 80+ Free Browser-Native Utilities
+
+In addition to client engineering, we build and maintain **[CryptoWebBuild Tools](https://tools.cryptowebbuild.com/)**, an open-source, client-side web utility ecosystem serving thousands of creators, marketers, and developers worldwide:
+
+<table>
+  <thead>
+    <tr>
+      <th width="25%">Category</th>
+      <th width="75%">Featured Live Web Tools & Resources</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>🤖 AI & Prompting</strong></td>
+      <td>
+        • <a href="https://tools.cryptowebbuild.com/ai-prompt-enhancer/"><strong>AI Prompt Enhancer</strong></a>: Optimize prompts for ChatGPT, Claude, DeepSeek & Midjourney using RTF & Chain-of-Thought.<br/>
+        • <a href="https://tools.cryptowebbuild.com/viral-hook-generator/"><strong>Viral Hook Generator</strong></a>: High-converting opening hooks for TikTok, YouTube Shorts & LinkedIn.
+      </td>
+    </tr>
+    <tr>
+      <td><strong>🎨 Social & Viral Media</strong></td>
+      <td>
+        • <a href="https://tools.cryptowebbuild.com/news-photo-card/"><strong>News Photo Card Maker</strong></a>: Viral breaking news banner graphics and canvas cards.<br/>
+        • <a href="https://tools.cryptowebbuild.com/fake-tweet-generator/"><strong>Fake Tweet Generator</strong></a>: High-fidelity tweet and X post mockups for visual storytelling.<br/>
+        • <a href="https://tools.cryptowebbuild.com/fake-instagram-generator/"><strong>Fake Instagram Generator</strong></a>: Pixel-perfect Instagram post and preview builder.<br/>
+        • <a href="https://tools.cryptowebbuild.com/fancy-font-generator/"><strong>Fancy Font Generator</strong></a>: Unicode fonts, bold/italic stylers for social bios.<br/>
+        • <a href="https://tools.cryptowebbuild.com/profile-border-maker/"><strong>Profile Border Maker</strong></a>: Avatar frame rings, glowing borders and gradients.
+      </td>
+    </tr>
+    <tr>
+      <td><strong>📈 SEO & Content Tools</strong></td>
+      <td>
+        • <a href="https://tools.cryptowebbuild.com/youtube-metadata/"><strong>YouTube Metadata Extractor</strong></a>: Extract video tags, descriptions, titles & HD thumbnails.<br/>
+        • <a href="https://tools.cryptowebbuild.com/caption-spacer/"><strong>Caption Spacer & Line Breaker</strong></a>: Clean Instagram & TikTok caption spacing without dots.<br/>
+        • <a href="https://tools.cryptowebbuild.com/readability-score-checker/"><strong>Readability Score Checker</strong></a>: Flesch-Kincaid grade level and readability analysis.<br/>
+        • <a href="https://tools.cryptowebbuild.com/keyword-density-checker/"><strong>Keyword Density Checker</strong></a>: Audit on-page keyword frequency and search engine density.
+      </td>
+    </tr>
+    <tr>
+      <td><strong>⚙️ Developer & Embeds</strong></td>
+      <td>
+        • <a href="https://tools.cryptowebbuild.com/embed/"><strong>Embeddable Web Widgets</strong></a>: Embed responsive, lightweight tools on any external website or blog.<br/>
+        • <a href="https://tools.cryptowebbuild.com/json-formatter/"><strong>JSON Formatter & Validator</strong></a>: Fast client-side tree formatting and syntax validation.<br/>
+        • <a href="https://github.com/cryptowebbuild/free-web-tools"><strong>Open Source GitHub Suite</strong></a>: Public repository and integration source code.<br/>
+        • <a href="https://tools.cryptowebbuild.com/blog/"><strong>SEO & Web Tools Blog</strong></a>: In-depth guides on prompt engineering, metadata extraction & SEO.
+      </td>
+    </tr>
+  </tbody>
+</table>
 
 ### 🛡️ The Security Advantage: Why Clients Trust Us
 
