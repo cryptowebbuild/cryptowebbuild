@@ -3,7 +3,7 @@
 AI-assisted web developer from Dhaka, Bangladesh. I help local and service businesses get recommended by ChatGPT & Google AI, and I build the fast websites that turn that visibility into customers. I build and deliver everything myself — you work directly with me.
 
 ## What I do
-- **GEO / AI Search Visibility** — written diagnostic ($149, credited toward implementation) and implementation: entity clarity, schema, answer-ready service pages. No call needed, everything by email. [Service page](https://cryptowebbuild.com/services/geo-ai-search-visibility) · [Sample report](https://cryptowebbuild.com/geo-sample-report)
+- **Async AI search visibility audit for US home service businesses** — no-call, under-$150 ($149, credited toward implementation) written audit for plumbers/HVAC: 20 buyer prompts, competitor citation log, prioritized fixes by email. [Async audit page](https://cryptowebbuild.com/services/async-ai-search-visibility-audit) · [GEO service](https://cryptowebbuild.com/services/geo-ai-search-visibility) · [Sample report](https://cryptowebbuild.com/geo-sample-report)
 - **Fast websites & landing pages** — Next.js, speed + technical SEO + conversion focused.
 - **E-commerce / F-commerce storefronts** — checkout flows for Bangladesh and global payments.
 - **Python & Django web apps** — backend, REST APIs, automation. Currently deepening through Ostad's Full Stack Product Engineering program while shipping real projects.
