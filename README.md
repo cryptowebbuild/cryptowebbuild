@@ -1,6 +1,6 @@
 # Hi, I'm Shagar Ahmed
 
-AI-assisted web developer from Dhaka, Bangladesh. I help local and service businesses get recommended by ChatGPT & Google AI, and I build the fast websites that turn that visibility into customers. I build and deliver everything myself — you work directly with me.
+Web developer from Dhaka, Bangladesh. I build fast websites. I help local and service businesses get recommended by ChatGPT & Google AI, and I build fast websites that turn that visibility into customers. I build and deliver everything myself — you work directly with me.
 
 ## What I do
 - **Async AI search visibility audit for US home service businesses** — no-call, under-$150 ($149, credited toward implementation) written audit for plumbers/HVAC: 20 buyer prompts, competitor citation log, prioritized fixes by email. [Async audit page](https://cryptowebbuild.com/services/async-ai-search-visibility-audit) · [GEO service](https://cryptowebbuild.com/services/geo-ai-search-visibility) · [Sample report](https://cryptowebbuild.com/geo-sample-report)
@@ -23,6 +23,6 @@ Python · Django · Next.js · React · TypeScript · JavaScript · PostgreSQL �
 ## Contact
 - Email: hello@cryptowebbuild.com
 - Website: https://cryptowebbuild.com
-- LinkedIn: https://www.linkedin.com/in/sagorahamed/
+- LinkedIn: https://www.linkedin.com/in/shagar-ahmed/
 
 Open to client projects (written/async) and remote web developer roles.
